@@ -20,7 +20,7 @@
 ## 🛠️ 분석 환경
 
 - **Language:** Python 3.x
-- **Tools:** IDA Pro / Ghidra
+- **Tools:** IDA/ Ghidra
 
 ---
 
